@@ -1,0 +1,11 @@
+{
+  "name": "google-maps-scraper",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "web-ui",
+      "command": "DISABLE_TELEMETRY=1 ./bin/google-maps-scraper -web -addr :8080 -data-folder webdata"
+    }
+  ],
+  "ports": [8080]
+}
